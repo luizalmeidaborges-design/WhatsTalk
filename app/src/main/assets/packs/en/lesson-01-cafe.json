@@ -1,0 +1,113 @@
+{
+  "id": "en-01-cafe",
+  "language": "en-US",
+  "base": "pt-BR",
+  "title": "No café",
+  "contact": { "name": "Emma", "avatar": "E", "status": "atendente do Bean Café" },
+  "start": "greet",
+  "blocks": [
+    {
+      "id": "greet",
+      "say": { "text": "Hi there! Welcome to Bean Café. How are you today?", "pt": "Olá! Bem-vindo ao Bean Café. Como você está hoje?" },
+      "hint": "Diga que está bem e pergunte como ela está.",
+      "replies": [
+        {
+          "say": "I'm fine, thank you. And you?",
+          "pt": "Estou bem, obrigado. E você?",
+          "accept": ["fine thanks and you", "i am good thanks and you", "good thank you and you", "i'm good and you"],
+          "acceptPt": ["tudo bem e voce", "estou bem e voce", "bem obrigada e voce"],
+          "next": "order"
+        },
+        {
+          "say": "I'm a little tired.",
+          "pt": "Estou um pouco cansado.",
+          "accept": ["i'm tired", "a little tired", "i am very tired"],
+          "acceptPt": ["estou cansado", "estou cansada", "um pouco cansada"],
+          "next": "tired"
+        }
+      ]
+    },
+    {
+      "id": "tired",
+      "say": { "text": "Oh no! Then you need a good coffee. What can I get you?", "pt": "Ah não! Então você precisa de um bom café. O que vai querer?" },
+      "hint": "Peça um café ou um chá.",
+      "replies": [
+        {
+          "say": "I'd like a coffee, please.",
+          "pt": "Eu gostaria de um café, por favor.",
+          "accept": ["a coffee please", "coffee please", "can i have a coffee", "i want a coffee"],
+          "acceptPt": ["um cafe por favor", "quero um cafe"],
+          "next": "size"
+        },
+        {
+          "say": "I'd like a tea, please.",
+          "pt": "Eu gostaria de um chá, por favor.",
+          "accept": ["a tea please", "tea please", "can i have a tea", "i want a tea"],
+          "acceptPt": ["um cha por favor", "quero um cha"],
+          "next": "size"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "say": { "text": "I'm great, thanks for asking! What can I get you?", "pt": "Estou ótima, obrigada por perguntar! O que vai querer?" },
+      "hint": "Peça um café ou um chá.",
+      "replies": [
+        {
+          "say": "I'd like a coffee, please.",
+          "pt": "Eu gostaria de um café, por favor.",
+          "accept": ["a coffee please", "coffee please", "can i have a coffee", "i want a coffee"],
+          "acceptPt": ["um cafe por favor", "quero um cafe"],
+          "next": "size"
+        },
+        {
+          "say": "I'd like a tea, please.",
+          "pt": "Eu gostaria de um chá, por favor.",
+          "accept": ["a tea please", "tea please", "can i have a tea", "i want a tea"],
+          "acceptPt": ["um cha por favor", "quero um cha"],
+          "next": "size"
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "say": { "text": "Sure! Small, medium or large?", "pt": "Claro! Pequeno, médio ou grande?" },
+      "hint": "Escolha um tamanho.",
+      "replies": [
+        { "say": "Small, please.", "pt": "Pequeno, por favor.", "accept": ["small", "a small one"], "acceptPt": ["pequeno", "o pequeno"], "next": "here" },
+        { "say": "Medium, please.", "pt": "Médio, por favor.", "accept": ["medium", "a medium one"], "acceptPt": ["medio", "o medio"], "next": "here" },
+        { "say": "Large, please.", "pt": "Grande, por favor.", "accept": ["large", "a large one", "big please"], "acceptPt": ["grande", "o grande"], "next": "here" }
+      ]
+    },
+    {
+      "id": "here",
+      "say": { "text": "Is that for here or to go?", "pt": "É para comer aqui ou para viagem?" },
+      "hint": "Diga se é para consumir aqui ou levar.",
+      "replies": [
+        { "say": "For here, please.", "pt": "Para aqui, por favor.", "accept": ["for here", "here please"], "acceptPt": ["para comer aqui", "aqui", "para consumir aqui"], "next": "pay" },
+        { "say": "To go, please.", "pt": "Para viagem, por favor.", "accept": ["to go", "take away please", "takeaway"], "acceptPt": ["para viagem", "para levar"], "next": "pay" }
+      ]
+    },
+    {
+      "id": "pay",
+      "say": { "text": "That's four dollars. Cash or card?", "pt": "São quatro dólares. Dinheiro ou cartão?" },
+      "hint": "Diga como vai pagar.",
+      "replies": [
+        { "say": "Card, please.", "pt": "Cartão, por favor.", "accept": ["card", "by card", "credit card"], "acceptPt": ["cartao", "no cartao"], "next": "thanks" },
+        { "say": "Cash, please.", "pt": "Dinheiro, por favor.", "accept": ["cash", "in cash"], "acceptPt": ["dinheiro", "em dinheiro"], "next": "thanks" }
+      ]
+    },
+    {
+      "id": "thanks",
+      "say": { "text": "Here you go. Have a nice day!", "pt": "Aqui está. Tenha um ótimo dia!" },
+      "hint": "Agradeça e deseje um bom dia também.",
+      "replies": [
+        { "say": "Thank you! You too.", "pt": "Obrigado! Para você também.", "accept": ["thanks you too", "thank you you too", "thanks"], "acceptPt": ["obrigado voce tambem", "obrigada para voce tambem", "obrigado"], "next": "end" }
+      ]
+    },
+    {
+      "id": "end",
+      "say": { "text": "Bye! See you next time.", "pt": "Tchau! Até a próxima." }
+    }
+  ]
+}

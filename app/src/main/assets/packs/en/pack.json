@@ -1,0 +1,7 @@
+{
+  "id": "en-basic",
+  "language": "en-US",
+  "title": "Inglês básico",
+  "version": 1,
+  "lessons": ["lesson-01-cafe.json"]
+}
