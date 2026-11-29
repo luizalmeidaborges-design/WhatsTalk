@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+# Credenciais de assinatura nunca vão para o repositório
+*.jks
+*.keystore
+keystore.properties
